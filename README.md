@@ -4,7 +4,7 @@
 
 I build Android and iOS apps at Let’s Enkindle and take on freelance Flutter projects. My work spans AI search, training for pharmaceutical teams and order management for field sales reps.
 
-[**View my portfolio**](https://ronakpurohit007.github.io/ronakpurohit/)
+[**View my portfolio**](https://ronakpurohit007.github.io/)
 
 ## Apps I’ve worked on
 
@@ -22,4 +22,4 @@ I build Android and iOS apps at Let’s Enkindle and take on freelance Flutter p
 
 ## Have a Flutter project in mind?
 
-[Get in touch through my portfolio](https://ronakpurohit007.github.io/ronakpurohit/#contact) with the problem you want to solve, who will use the app and which platforms you need.
+[Get in touch through my portfolio](https://ronakpurohit007.github.io/#contact) with the problem you want to solve, who will use the app and which platforms you need.
